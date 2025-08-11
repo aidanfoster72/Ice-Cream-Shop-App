@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ice Cream Shop</string>
+    <string name="Title">Foster\'s Freezeria</string>
+    <string name="icecream_type">Selected Flavour</string>
+    <string name="icecream_quantity">Scoops</string>
+    <string name="total_amount">Total Amount: $%s</string>
+</resources>
